@@ -1,0 +1,204 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: var(--clr-verylightred);
+  font-family: sans-serif;
+}
+
+:root {
+  --clr-verydarkblue: #1a2456;
+  --clr-verylightred: #ff8b68;
+  --clr-Lightgrayishorange: #f0efed;
+  --clr-bluemostlyblue: #080b1b;
+}
+
+.header-main {
+  background-image: url("../src/assets/conimg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  padding-top: 20px;
+}
+
+.header-info {
+  display: flex;
+  justify-content:space-around;
+  font-size: larger;
+  background-color: var(--clr-verydarkblue);
+  align-items: center;
+  width: 98%;
+  margin: 0px auto;
+  padding: 0 5px;
+}
+
+.header-camera {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* optional — centers horizontally within its box */
+  text-transform: uppercase;
+}
+.icon-camera {
+  font-size: 40px;
+}
+.header-camera span {
+  padding-left: 5px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 30px; /* space between icon and text */
+  white-space: nowrap; /* no breaking inside li */
+  text-transform: uppercase;
+  list-style-type: none;
+}
+
+.list-items {
+  display: flex;
+  align-items: center; /* centers vertically */
+  justify-content: center; /* optional: centers horizontally inside li */
+  gap: 5px; /* space between BsBag, "usd", and dropdown */
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.icon-bar {
+  display: none;
+}
+  .close-icons{
+    display: none;
+  }
+@media screen and (max-width:1200px) {
+  .header-main {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center; 
+    padding-top: 0;
+  }
+
+  .header-camera {
+    display: flex;
+    align-self: flex-start; /* optional — centers horizontally within its box */
+    text-transform: uppercase;
+  }
+  .header-info {
+    display: flex;
+    margin:0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--clr-verydarkblue);
+    width: 100%;
+    padding: 0;
+    border-radius: 0px;
+    font-size: 1.5rem;
+    position: relative;
+  }
+
+  .icon-bar {
+    display: block;
+    position: absolute;
+    top: 10px;
+    right: 60px;
+    cursor: pointer;
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    position:fixed;
+    top: 0;
+    left:0;
+    background-color: var(--clr-verydarkblue);
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0px 0;
+    z-index: 3;
+   
+  }
+
+  .close-icons{
+    display: block;
+    position:absolute;
+    top: 10px;
+  
+    z-index:3;
+    cursor: pointer;
+
+  }
+
+  nav ul li {
+    padding-top: 8px;
+  }
+
+  .list-items {
+    display: flex;
+    align-items: center; /* centers vertically */
+    justify-content: center; /* optional: centers horizontally inside li */
+    gap: 0px; /* space between BsBag, "usd", and dropdown */
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .header-main {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center; /* center horizontally */
+    padding-top: 0;
+  }
+
+  .header-camera {
+    display: flex;
+    align-self: flex-start; /* optional — centers horizontally within its box */
+    text-transform: uppercase;
+  }
+  .header-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--clr-verydarkblue);
+    width: 100%;
+    padding: 0;
+    border-radius: 0px;
+    font-size: 1.5rem;
+    position: relative;
+  }
+
+  .icon-bar {
+    display: block;
+    position: absolute;
+    top: 10px;
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 5px 0;
+  }
+
+  nav ul li {
+    padding-top: 4px;
+  }
+
+  .list-items {
+    display: flex;
+    align-items: center; /* centers vertically */
+    justify-content: center; /* optional: centers horizontally inside li */
+    gap: 0px; /* space between BsBag, "usd", and dropdown */
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+}
